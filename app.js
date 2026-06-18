@@ -126,12 +126,12 @@ if (sliderContainer) {
 
 // Case Study Slider Logic
 const caseStudies = [
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-3.png",
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-4.png",
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-5.png",
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-6.png",
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-7.png",
-  "./Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-8.png"
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-3.png",
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-4.png",
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-5.png",
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-6.png",
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-7.png",
+  "./assets/Case Studies 2026 - Clientness/Case Studies 2026 - Clientness-8.png"
 ];
 
 const caseSliderContainer = document.getElementById('case-study-slider');
