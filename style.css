@@ -2345,3 +2345,36 @@ ol {
 .service-card,
 .pricing-card,
 .text-testimonials-card { box-shadow: none !important; }
+
+/* ============================================
+   Intro emphasis + unified white-button font
+   ============================================ */
+.intro-section {
+  padding-top: 60px;
+  padding-bottom: 84px;   /* more breathing room before "What We Do" */
+}
+
+.intro-section .intro-copy {
+  max-width: 820px;
+  font-size: 23px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.intro-section .intro-copy strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .intro-section .intro-copy { font-size: 18px; }
+}
+
+/* Same button font everywhere (header, footer, pricing, expert page) */
+.btn-white {
+  font-family: "Inter Display", "Inter", sans-serif;
+  font-weight: 700;
+  font-feature-settings: normal;
+  -webkit-font-feature-settings: normal;
+  letter-spacing: -0.2px;
+}
