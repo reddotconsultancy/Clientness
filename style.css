@@ -2287,3 +2287,23 @@ ol {
     max-width: 340px;
   }
 }
+
+/* ============================================
+   Hero price note + unified button typography
+   ============================================ */
+.hero-price .price-note {
+  display: block;
+  margin-top: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: normal;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Make the header CTA use the same glyphs/weight as the lower CTA buttons */
+.site-header .btn-white {
+  font-feature-settings: normal !important;
+  -webkit-font-feature-settings: normal !important;
+  font-weight: 700 !important;
+}
