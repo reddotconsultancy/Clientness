@@ -2240,3 +2240,50 @@ ol {
     font-size: 15.5px;
   }
 }
+/* ============================================
+   FLAT BUTTONS — remove all glows / gradients
+   ============================================ */
+.btn,
+.btn-white,
+.site-header .btn-white,
+.footer-actions .btn-white,
+.bento-actions .btn-white,
+.btn-gradient-insta {
+  box-shadow: none !important;
+}
+
+.btn:hover,
+.btn-white:hover,
+.site-header .btn-white:hover,
+.footer-actions .btn-white:hover,
+.bento-actions .btn-white:hover,
+.btn-gradient-insta:hover {
+  box-shadow: none !important;
+  transform: none !important;
+  opacity: 0.9 !important;
+}
+
+/* Secondary outline button (use with btn-white for sizing) */
+.btn-outline {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 600px) {
+  .footer-actions,
+  .bento-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .footer-actions .btn-white,
+  .bento-actions .btn-white {
+    width: 100%;
+    max-width: 340px;
+  }
+}
