@@ -2460,3 +2460,93 @@ ol {
 @media (max-width: 600px) {
   .blog-grid { grid-template-columns: 1fr; }
 }
+
+/* ============================================
+   HERO VIDEO custom controls (Vimeo API)
+   ============================================ */
+.hero-video-container { position: relative; }
+
+.hero-video-controls {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.hero-video-container:hover .hero-video-controls,
+.hero-video-container:focus-within .hero-video-controls {
+  opacity: 1;
+}
+
+.hv-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  line-height: 0;
+  flex-shrink: 0;
+}
+.hv-btn:hover { opacity: 0.85; }
+
+.hv-time {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  min-width: 40px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.hv-slider {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255,255,255,0.3);
+  cursor: pointer;
+  outline: none;
+}
+.hv-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px; height: 13px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+}
+.hv-slider::-moz-range-thumb {
+  width: 13px; height: 13px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.hv-unmute {
+  position: absolute;
+  top: 16px; right: 16px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hv-unmute:hover { background: rgba(0,0,0,0.75); }
+.hv-unmute.hidden { display: none; }
