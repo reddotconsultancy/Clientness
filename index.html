@@ -153,9 +153,55 @@
         <p class="hero-price">Starting at just ₹4,999 <span class="price-note">(No extra or hidden charges. GST Inclusive.)</span></p>
       </div>
       
-      <div class="hero-video-container">
-        <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1200720945?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;loop=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Clientness"></iframe></div>
+      <div class="hero-video-container" id="hero-video">
+        <div class="hero-video-frame" style="padding:75% 0 0 0;position:relative;">
+          <iframe id="hero-vimeo" src="https://player.vimeo.com/video/1209178993?autoplay=1&amp;controls=0&amp;title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;playsinline=1&amp;app_id=58479&amp;dnt=1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Clientness"></iframe>
+        </div>
+        <button class="hv-unmute hidden" id="hv-unmute" type="button" aria-label="Tap for sound">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+          Tap for sound
+        </button>
+        <div class="hero-video-controls" id="hero-controls">
+          <button class="hv-btn" id="hv-play" type="button" aria-label="Play or pause"></button>
+          <input class="hv-slider" id="hv-slider" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek video">
+          <span class="hv-time" id="hv-time">0:00</span>
+          <button class="hv-btn" id="hv-mute" type="button" aria-label="Mute or unmute"></button>
+        </div>
       </div>
+      <script src="https://player.vimeo.com/api/player.js"></script>
+      <script>
+      (function () {
+        if (!window.Vimeo) return;
+        var f = document.getElementById('hero-vimeo');
+        var player = new Vimeo.Player(f);
+        var playBtn = document.getElementById('hv-play');
+        var muteBtn = document.getElementById('hv-mute');
+        var slider = document.getElementById('hv-slider');
+        var timeEl = document.getElementById('hv-time');
+        var unmute = document.getElementById('hv-unmute');
+        var duration = 0, seeking = false;
+        var IPLAY = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>';
+        var IPAUSE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>';
+        var ISOUND = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>';
+        var IMUTE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>';
+        function fmt(t) { t = Math.floor(t || 0); var m = Math.floor(t / 60), s = t % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+        function setPlay(p) { playBtn.innerHTML = p ? IPAUSE : IPLAY; }
+        function setMute(m) { muteBtn.innerHTML = m ? IMUTE : ISOUND; }
+        setPlay(true); setMute(false);
+        player.getDuration().then(function (d) { duration = d; });
+        player.setMuted(false).then(function () { return player.setVolume(1); }).then(function () { return player.play(); })
+          .then(function () { unmute.classList.add('hidden'); setMute(false); })
+          .catch(function () { player.setMuted(true).then(function () { return player.play(); }); unmute.classList.remove('hidden'); setMute(true); });
+        player.on('play', function () { setPlay(true); });
+        player.on('pause', function () { setPlay(false); });
+        player.on('timeupdate', function (d) { if (!seeking && duration) { slider.value = (d.seconds / duration) * 100; } timeEl.textContent = fmt(d.seconds); });
+        playBtn.addEventListener('click', function () { player.getPaused().then(function (p) { if (p) { player.play(); } else { player.pause(); } }); });
+        muteBtn.addEventListener('click', function () { player.getMuted().then(function (m) { var nm = !m; player.setMuted(nm); if (!nm) { player.setVolume(1); unmute.classList.add('hidden'); } setMute(nm); }); });
+        unmute.addEventListener('click', function () { player.setMuted(false); player.setVolume(1); player.play(); setMute(false); unmute.classList.add('hidden'); });
+        slider.addEventListener('input', function () { seeking = true; if (duration) { timeEl.textContent = fmt((slider.value / 100) * duration); } });
+        slider.addEventListener('change', function () { if (duration) { player.setCurrentTime((slider.value / 100) * duration); } seeking = false; });
+      })();
+      </script>
     </section>
 
     <!-- STATS SECTION -->
