@@ -135,6 +135,11 @@ nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);backdrop-f
 .dark h2{color:#fff}.dark p{color:#c9c9cf}
 .book-in{text-align:center;max-width:640px;margin:0 auto}
 .dark .btn.white{box-shadow:0 10px 30px -12px rgba(255,255,255,.4)}
+.cal-card{max-width:1000px;margin:0 auto;background:#fff;border-radius:24px;padding:8px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.cal-inline{width:100%;min-height:620px;border-radius:18px;overflow:hidden}
+.cal-inline iframe{border-radius:18px}
+.cal-fallback{text-align:center;color:var(--muted);padding:70px 24px;font-size:15.5px}
+.cal-fallback a{color:var(--accent);font-weight:600}
 
 /* footer */
 footer{background:var(--ink);color:#8d8d94;padding:0 0 40px}
@@ -163,7 +168,7 @@ footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-h
     <div class="nav-links">
       <a href="#work">Work</a><a href="#plan">Plan</a><a href="#process">How it works</a><a href="#book">Book a call</a>
     </div>
-    <a class="btn" href="#book" style="padding:10px 20px;font-size:15px">Book a call</a>
+    <a class="btn book-cta" href="#book" style="padding:10px 20px;font-size:15px">Book a call</a>
   </div>
 </nav>
 
@@ -176,7 +181,7 @@ footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-h
         <h1>Instagram posts, reels and ads for ₹9,999 a month.</h1>
         <p class="lede">We make and publish your content and manage one Meta ad campaign for your business. You send your details once, and we handle the rest of the month.</p>
         <div class="hero-cta">
-          <a class="btn" href="#book">Book a call →</a>
+          <a class="btn book-cta" href="#book">Book a call →</a>
           <a class="btn ghost" href="#work">See our work</a>
         </div>
         <div class="trust">
@@ -189,7 +194,7 @@ footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-h
         <p class="tagp">Monthly plan</p>
         <div class="price">₹9,999<span>/mo</span></div>
         <small>Ad spend is paid to Meta directly from your own card. Minimum ₹300 a day.</small>
-        <a class="btn" href="#book" style="width:100%;justify-content:center">Book a call</a>
+        <a class="btn book-cta" href="#book" style="width:100%;justify-content:center">Book a call</a>
       </div>
     </div>
   </div>
@@ -243,7 +248,7 @@ footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-h
     </div>
 
     <div class="gallery posts" id="gal" aria-live="polite"></div>
-    <p class="work-note">Want to see a specific niche? <a href="#book" style="color:var(--accent);font-weight:600">Book a call</a> and we'll show you work for your type of business.</p>
+    <p class="work-note">Want to see a specific niche? <a class="book-cta" href="#book" style="color:var(--accent);font-weight:600">Book a call</a> and we'll show you work for your type of business.</p>
   </div>
 </section>
 
@@ -272,15 +277,19 @@ footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-h
   </div>
 </section>
 
-<!-- ===== BOOK ===== -->
+<!-- ===== BOOK (Cal.com) ===== -->
 <section class="sec dark" id="book">
-  <div class="wrap book-in">
-    <h2>Book a call to get started.</h2>
-    <p>A short call to check the plan fits your business. After that, onboarding and everything else happens in Telegram.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px">
-      <!-- Put your booking link (Cal.com / Topmate / Calendly) in the href below -->
-      <a class="btn white" href="BOOKING_LINK_HERE">Book a call</a>
-      <a class="btn ghost" href="https://instagram.com/clientness" style="background:transparent;color:#fff;border-color:#3a3a40" target="_blank" rel="noopener">Message us on Instagram</a>
+  <div class="wrap">
+    <div class="book-in" style="margin-bottom:30px">
+      <span class="ey" style="background:rgba(255,255,255,.12);color:#fff">Book a call</span>
+      <h2>Pick a time that works for you.</h2>
+      <p>A short call to check the plan fits your business. After that, onboarding and everything else happens in Telegram.</p>
+    </div>
+    <!-- Cal.com inline calendar renders here -->
+    <div class="cal-card">
+      <div id="cal-inline" class="cal-inline">
+        <p class="cal-fallback">Loading the calendar… if it doesn't appear, <a href="https://instagram.com/clientness" target="_blank" rel="noopener">message us on Instagram</a> and we'll set a time.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -369,6 +378,29 @@ document.getElementById('tabs').addEventListener('click', function(e){
   render(b.dataset.tab);
 });
 render('posts');
+
+/* ===========================================================
+   CAL.COM BOOKING
+   Replace CAL_LINK with your real Cal.com event link once created,
+   in the form "username/event-slug" (e.g. "clientness/intro-call").
+   This one value powers both the inline calendar and every
+   "Book a call" button (popup). Nothing else to change.
+   =========================================================== */
+var CAL_LINK = "clientness/30min"; // TODO: set to your real Cal.com link
+
+(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+
+try {
+  Cal("init", {origin:"https://cal.com"});
+  // inline calendar in the booking section
+  Cal("inline", { elementOrSelector:"#cal-inline", calLink: CAL_LINK, layout:"month_view" });
+  Cal("ui", { hideEventTypeDetails:false, layout:"month_view" });
+  // wire every "Book a call" button to open the Cal popup
+  document.querySelectorAll('.book-cta').forEach(function(b){
+    b.setAttribute('data-cal-link', CAL_LINK);
+    b.setAttribute('data-cal-config', '{"layout":"month_view"}');
+  });
+} catch(e){ /* if Cal fails to load, buttons fall back to scrolling to #book */ }
 </script>
 </body>
 </html>
