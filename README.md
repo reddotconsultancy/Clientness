@@ -13,7 +13,7 @@ Website for **Clientness**, consulting that takes agencies from zero to one. Bui
 | Questions | `_data/faq.yml` |
 | Ad gallery | `_data/ads.yml` and `assets/images/site/` |
 | Headline, about and other page text | `index.html` |
-| Look of the site (old static page, lightly modernised) | `assets/css/main.css` |
+| Look of the site (plain, late 90s style) | `assets/css/main.css` |
 
 Commit to `main` and GitHub Pages rebuilds the site.
 
