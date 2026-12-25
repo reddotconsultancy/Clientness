@@ -24,12 +24,12 @@
     <p class="name"><a href="{{ '/' | relative_url }}">Clientness</a></p>
     <p class="tag">Consulting for new agency owners in 2027.</p>
     <nav aria-label="Main">
-      <a href="{{ '/' | relative_url }}">Home</a> |
-      <a href="{{ '/' | relative_url }}#how">How it works</a> |
+      <a href="{{ '/' | relative_url }}#plans">Plans</a> |
       <a href="{{ '/' | relative_url }}#work">Case studies</a> |
-      <a href="{{ '/' | relative_url }}#about">About</a> |
-      <a href="{{ '/' | relative_url }}#questions">Questions</a> |
-      {% include book.html label="Book a call" %}
+      <a href="{{ '/' | relative_url }}#roadmap">7 day roadmap</a> |
+      <a href="{{ '/' | relative_url }}#free">What's free</a> |
+      {% include book.html label="Book a call" %} |
+      {% include whatsapp.html label="WhatsApp" %}
     </nav>
   </header>
   <hr>
@@ -39,13 +39,14 @@
   <hr>
   <footer>
     <p>
+      {% include whatsapp.html label="WhatsApp" %} |
       <a href="mailto:{{ site.email }}">{{ site.email }}</a> |
       <a href="{{ site.instagram }}">Instagram</a> |
       <a href="{{ '/privacy/' | relative_url }}">Privacy</a> |
       <a href="{{ '/tos/' | relative_url }}">Terms</a> |
       <a href="{{ '/refund/' | relative_url }}">Refunds</a>
     </p>
-    <p>Results shown come from specific clients. They are not typical and not a promise. Yours will depend on your market, your offer and the work you put in. Clientness is not affiliated with or endorsed by Meta.</p>
+    <p>Results come from specific clients and are not a promise. Yours will depend on your market and your work. Photos are stock pictures.</p>
     <p>Copyright &copy; {{ site.time | date: "%Y" }} Clientness. Page last updated {{ site.time | date: "%-d %B %Y" }}.</p>
   </footer>
 </div>

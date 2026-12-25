@@ -1,0 +1,1 @@
+<a{% if include.class %} class="{{ include.class }}"{% endif %} href="https://wa.me/{{ site.whatsapp }}?text={{ site.whatsapp_text | url_encode | replace: "+", "%20" }}">{{ include.label }}</a>

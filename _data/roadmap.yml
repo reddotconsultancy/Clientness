@@ -1,0 +1,7 @@
+- { task: "Pick your client", detail: "Choose one type of business to work with, and the one problem you will solve for them." }
+- { task: "Make your offer", detail: "Decide what they get, how long it takes and what it costs." }
+- { task: "Set up your page", detail: "Put up a one page website and clean up your Instagram profile." }
+- { task: "Find 50 leads", detail: "List 50 businesses with a name, a phone number and an Instagram page." }
+- { task: "Send messages", detail: "Message or call the first 25 businesses on your list." }
+- { task: "Follow up", detail: "Message everyone who didn't reply, and start on the other 25." }
+- { task: "Get ready to sell", detail: "Practise your sales call and prepare a proposal and an invoice." }

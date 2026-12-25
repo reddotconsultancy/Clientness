@@ -1,0 +1,22 @@
+- name: Free call and roadmap
+  price: Free
+  for: Everyone starts here
+  gets:
+    - One 15 minute call
+    - A 7 day roadmap made for your agency
+    - An action plan you can follow on your own
+- name: Hourly consulting
+  price: Pay per hour
+  for: You have one problem to fix
+  gets:
+    - A one to one call on your problem
+    - A written plan after the call
+    - No monthly commitment
+- name: Weekly mentorship
+  price: Pay per week
+  for: You want someone to work with until it's running
+  gets:
+    - One call every week
+    - A new action plan every week
+    - We review what you did and fix what didn't work
+    - WhatsApp support between calls

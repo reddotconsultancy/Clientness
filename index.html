@@ -1,131 +1,64 @@
 ---
 layout: default
 ---
-<h1>We take agencies from zero to one.</h1>
+<h1>Consulting for people starting an agency</h1>
+<p>We help you decide what to sell, get your first clients and run the work. You can book by the hour, or work with us every week.</p>
+<p class="buttons">{% include book.html class="button" label="Book a free call" %} {% include whatsapp.html class="button green" label="WhatsApp us" %}</p>
+<img class="lead" src="{{ '/assets/images/stock/handshake.jpg' | relative_url }}" width="760" height="507" alt="Two people shaking hands in an office">
 
-<p>You have the skill. We help you decide what to sell, find the people who need it, and sign your first clients.</p>
-
-<p>{% include book.html class="button" label="Book a free 15 minute call" %}</p>
-
-<p>On this page:</p>
-<ul>
-  <li><a href="#problem">Why good agencies stay stuck at zero</a></li>
-  <li><a href="#how">How it works: the 30 day plan</a></li>
-  <li><a href="#work">Case studies</a> ({{ site.data.case_studies | size }})</li>
-  <li><a href="#accounts">Screenshots from the ad accounts</a></li>
-  <li><a href="#ads">Ads we have made</a></li>
-  <li><a href="#letters">What clients say</a></li>
-  <li><a href="#about">About Jasim</a></li>
-  <li><a href="#questions">Questions</a></li>
-</ul>
-
-<hr>
-
-<h2 id="problem">Why good agencies stay stuck at zero</h2>
-<p>Being good at the work doesn't bring in the work.</p>
-<p>You can run the ads, build the site or edit the videos. Then someone asks what you offer, and the answer is a long list of services.</p>
-<p>So you post for a week, send a few messages, get one reply, and the call ends with “send me the details”. It is easy to think you need another course.</p>
-<p>Usually you need three things:</p>
+<h2>How to start</h2>
 <ol>
-  <li>A clear offer.</li>
-  <li>A steady way to start conversations.</li>
-  <li>A sales call that ends with a price.</li>
+  <li>Book a free 15 minute call.</li>
+  <li>Get your free 7 day roadmap and action plan.</li>
+  <li>Do it yourself, or pick hourly consulting or weekly mentorship.</li>
 </ol>
 
 <hr>
 
-<h2 id="how">How it works: the 30 day plan</h2>
-<p>One job a day, for 30 days. We work through it together. After day 30 you run the same month again with a new list.</p>
-<table class="plan">
-  <thead><tr><th scope="col">Days</th><th scope="col">What we do</th></tr></thead>
+<h2 id="plans">Plans</h2>
+<table class="plans">
+  <thead><tr><th scope="col">Plan</th><th scope="col">What you get</th><th scope="col">Price</th></tr></thead>
   <tbody>
-    {% for s in site.data.steps %}
+    {% for p in site.data.plans %}
     <tr>
-      <td>{{ s.from }} to {{ s.to }}</td>
-      <td><b>{{ s.title }}</b><p>{{ s.text }}</p><p><i>By the end: {{ s.result }}.</i></p></td>
+      <td><b>{{ p.name }}</b><br><i>{{ p.for }}</i></td>
+      <td><ul>{% for g in p.gets %}<li>{{ g }}</li>{% endfor %}</ul></td>
+      <td>{{ p.price }}</td>
     </tr>
     {% endfor %}
   </tbody>
 </table>
+<p>We tell you the price of the paid plans on the free call, before you decide anything.</p>
 
 <hr>
 
 <h2 id="work">Case studies</h2>
-<p>These are businesses my own agency has worked with. It is the kind of work I'll help you sell and deliver. Figures cover 90 days, reported in April 2026.</p>
-<table>
-  <thead><tr><th scope="col">Client</th><th scope="col">Result</th></tr></thead>
+{% for c in site.data.agencies %}{% if c.result != "" %}{% include case.html case=c %}{% endif %}{% endfor %}
+{% for c in site.data.case_studies %}{% include case.html case=c %}{% endfor %}
+<p>Results are for 90 days, reported in April 2026.</p>
+
+<hr>
+
+<h2 id="roadmap">The 7 day roadmap</h2>
+<table class="roadmap">
+  <thead><tr><th scope="col">Day</th><th scope="col">What you do</th></tr></thead>
   <tbody>
-    {% for c in site.data.case_studies %}
-    <tr><td><a href="#case-{{ forloop.index }}">{{ c.client }}</a></td><td>{{ c.headline }}</td></tr>
+    {% for d in site.data.roadmap %}
+    <tr><td>Day {{ forloop.index }}</td><td><b>{{ d.task }}.</b> {{ d.detail }}</td></tr>
     {% endfor %}
   </tbody>
 </table>
 
-{% for c in site.data.case_studies %}
-<h3 id="case-{{ forloop.index }}">{{ forloop.index }}. {{ c.client }}</h3>
-<p><b>{{ c.headline }}.</b> {{ c.story }}</p>
+<hr>
+
+<h2 id="free">What you get for free</h2>
 <ul>
-  {% for s in c.stats %}<li>{{ s.label }}: <b>{{ s.value }}</b></li>
+  {% for f in site.data.free %}<li>{{ f }}</li>
   {% endfor %}
 </ul>
-{% endfor %}
-<p class="up"><a href="#">Back to top</a></p>
-
-<hr>
-
-<h2 id="accounts">Screenshots from the ad accounts</h2>
-<p>From campaigns we managed. Client names are hidden. Click a picture to see it full size.</p>
-<div class="shots">
-  <figure class="wide">
-    <a href="{{ '/assets/images/site/campaign-results-overview.webp' | relative_url }}"><img src="{{ '/assets/images/site/campaign-results-overview.webp' | relative_url }}" width="1600" height="762" loading="lazy" alt="Meta Ads Manager table showing results from 71 campaigns"></a>
-    <figcaption>One account, 71 campaigns, April 2023 to May 2026</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ '/assets/images/site/education-whatsapp-results.webp' | relative_url }}"><img src="{{ '/assets/images/site/education-whatsapp-results.webp' | relative_url }}" width="1061" height="852" loading="lazy" alt="Dashboard showing 498 conversations at ₹18.71 each"></a>
-    <figcaption>Education: 498 conversations at ₹18.71 each</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ '/assets/images/site/ayurveda-awareness-results.webp' | relative_url }}"><img src="{{ '/assets/images/site/ayurveda-awareness-results.webp' | relative_url }}" width="1061" height="852" loading="lazy" alt="Dashboard showing a reach of 153,831 people for ₹338.98"></a>
-    <figcaption>Ayurveda: 153,831 people reached for ₹339</figcaption>
-  </figure>
-</div>
-
-<hr>
-
-<h2 id="ads">Ads we have made</h2>
-<div class="ads">
-  {% for a in site.data.ads %}{% capture src %}{{ '/assets/images/site/' | append: a.file | append: '.webp' | relative_url }}{% endcapture %}
-  <figure><a href="{{ src }}"><img src="{{ src }}" width="720" height="720" loading="lazy" alt="{{ a.alt }}"></a><figcaption>{{ a.name }}</figcaption></figure>
-  {% endfor %}
-</div>
-
-<hr>
-
-<h2 id="letters">What clients say</h2>
-{% for q in site.data.quotes %}
-<blockquote><p>“{{ q.text }}”</p><p><i>{{ q.who }}</i></p></blockquote>
-{% endfor %}
-
-<hr>
-
-<h2 id="about">About Jasim</h2>
-<p>I run a marketing agency. Finding clients is a part of the job I do every week, in DMs and on calls with real businesses.</p>
-<p>Clientness is where I help other agency owners do the same. You get the messages, the call structure and the offers I use myself, fitted to what you do.</p>
-
-<hr>
-
-<h2 id="questions">Questions</h2>
-<dl>
-  {% for f in site.data.faq %}
-  <dt>{{ f.q }}</dt>
-  <dd>{{ f.a }}</dd>
-  {% endfor %}
-</dl>
 
 <hr>
 
 <h2 id="book">Book a call</h2>
-<p>Tell me where you're stuck. It takes 15 minutes and it's free. You'll leave knowing what to work on next.</p>
-<p>{% include book.html class="button" label="Pick a time" %}</p>
-<p>Or write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
-<p class="up"><a href="#">Back to top</a></p>
+<p>15 minutes, free. Or message us on WhatsApp: {% include whatsapp.html label=site.whatsapp_display %}</p>
+<p class="buttons">{% include book.html class="button" label="Book a free call" %} {% include whatsapp.html class="button green" label="WhatsApp us" %}</p>

@@ -1,0 +1,14 @@
+{% assign c = include.case %}
+<div class="case">
+  <img class="photo" src="{{ '/assets/images/stock/' | append: c.photo | relative_url }}" width="520" height="347" loading="lazy" alt="">
+  <div>
+    {% if c.logo and c.logo != "" %}<img class="mark" src="{{ '/assets/images/agencies/' | append: c.logo | relative_url }}" loading="lazy" alt="{{ c.name }}">{% endif %}
+    <h3>{{ c.name }}</h3>
+    <p class="result">{{ c.result }}</p>
+    {% if c.did != "" %}<p>{{ c.did }}</p>{% endif %}
+    {% if c.stats.size > 0 %}<table>
+      <tr>{% for s in c.stats %}<th scope="col">{{ s.label }}</th>{% endfor %}</tr>
+      <tr>{% for s in c.stats %}<td>{{ s.value }}</td>{% endfor %}</tr>
+    </table>{% endif %}
+  </div>
+</div>

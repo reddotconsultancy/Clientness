@@ -6,14 +6,16 @@ Website for **Clientness**, consulting that takes agencies from zero to one. Bui
 
 | What | Where |
 | --- | --- |
-| Booking link, email, Instagram | `_config.yml` |
-| Case studies | `_data/case_studies.yml` |
-| 30 day plan | `_data/steps.yml` |
-| Client quotes | `_data/quotes.yml` |
-| Questions | `_data/faq.yml` |
-| Ad gallery | `_data/ads.yml` and `assets/images/site/` |
-| Headline, about and other page text | `index.html` |
+| Booking link, WhatsApp, email | `_config.yml` |
+| Plans | `_data/plans.yml` |
+| Agency case studies (hidden until `result` is filled in) | `_data/agencies.yml` |
+| Business case studies | `_data/case_studies.yml` |
+| 7 day roadmap | `_data/roadmap.yml` |
+| What people get for free | `_data/free.yml` |
+| Headline and other page text | `index.html` |
 | Look of the site (plain, late 90s style) | `assets/css/main.css` |
+
+Stock photos in `assets/images/stock/` are from Unsplash.
 
 Commit to `main` and GitHub Pages rebuilds the site.
 

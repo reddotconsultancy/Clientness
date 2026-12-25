@@ -1,0 +1,13 @@
+# Agency case studies. An agency shows on the site only when "result" is filled in.
+#
+# logo:   put the file in assets/images/agencies/ and write its name, e.g. advea.png
+# photo:  a file name from assets/images/stock/
+# result: one line with the real result, e.g. "0 to 6 clients in 3 months"
+# did:    one or two lines on what you worked on together
+# stats:  up to three, e.g.  - { value: "6", label: "Clients" }
+
+- { name: Advea, logo: "", photo: highfive.jpg, result: "", did: "", stats: [] }
+- { name: Framery, logo: "", photo: notes.jpg, result: "", did: "", stats: [] }
+- { name: WJI, logo: "", photo: chart.jpg, result: "", did: "", stats: [] }
+- { name: Feno, logo: "", photo: phone.jpg, result: "", did: "", stats: [] }
+- { name: Dax, logo: "", photo: handshake.jpg, result: "", did: "", stats: [] }

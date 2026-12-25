@@ -1,48 +1,49 @@
-# One entry per case study. Copy a block to add another.
-- client: Travel company, India
-  headline: 1,100+ enquiries from about ₹20,000 in ads
-  story: Ads were built around single destinations instead of the company as a whole, so people who messaged already knew where they wanted to go. Clear packages and steady follow-up turned those chats into more than 100 bookings.
+# Business case studies. Same fields as agencies.yml.
+- name: Travel company, India
+  photo: travel.jpg
+  result: 100+ bookings from about ₹20,000 in ads
+  did: Ads for single destinations, with follow-up on every enquiry.
   stats:
-    - { value: "1,100+", label: Conversations }
-    - { value: "₹20", label: Average cost each }
+    - { value: "1,100+", label: Enquiries }
+    - { value: "₹20", label: Cost per enquiry }
     - { value: "100+", label: Bookings }
-
-- client: Fitness coach selling to the US
-  headline: 10 to 15 new clients a week
-  story: We picked one narrow group to speak to, married women in the US dealing with PCOD and thyroid issues. Content and ads both spoke only to them. One campaign alone brought in 280 conversations.
+- name: Fitness coach, selling to the US
+  photo: fitness.jpg
+  result: 10 to 15 new clients a week
+  did: Content and ads for one group, married women in the US with PCOD and thyroid issues.
   stats:
     - { value: "10–15", label: Clients a week }
     - { value: "600K+", label: Organic views }
     - { value: "₹85K", label: Ad spend }
-
-- client: Ayurveda hospital and pharmacy
-  headline: 10 to 25 appointments booked every week
-  story: Patient testimonials did the selling. They built enough trust to grow the page past 10,000 followers, and a small ad budget sent the right people straight into a chat with the clinic.
+- name: Ayurveda hospital
+  photo: spa.jpg
+  result: 10 to 25 appointments a week
+  did: Patient testimonial videos, and ads that open a chat with the clinic.
   stats:
-    - { value: "242", label: Conversations }
-    - { value: "₹25.51", label: Cost each }
+    - { value: "242", label: Enquiries }
+    - { value: "₹25.51", label: Cost per enquiry }
     - { value: "442K+", label: Organic views }
-
-- client: Education brand
-  headline: 30 to 50 admissions a month
-  story: We narrowed the audience, simplified the creatives and put a proper follow-up routine behind every enquiry, so paid traffic kept turning into real enrolments.
+- name: Education company
+  photo: school.jpg
+  result: 30 to 50 admissions a month
+  did: Simpler ads, a narrower audience and a fixed follow-up routine.
   stats:
     - { value: "30–50", label: Monthly admissions }
-    - { value: "240+", label: Conversations }
+    - { value: "240+", label: Enquiries }
     - { value: "₹30K", label: Ad spend }
-
-- client: Online guitar tutor
-  headline: 378 enquiries at ₹6.32 each
-  story: A small coaching business with a tiny budget. Reels showed what a student would be able to play, and a short path from enquiry to enrolment did the rest.
+- name: Online guitar tutor
+  photo: guitar.jpg
+  result: 378 enquiries from ₹2,389 in ads
+  did: Reels, ads and a short path from enquiry to enrolment.
   stats:
-    - { value: "378", label: Conversations }
-    - { value: "₹2,389", label: Ad spend }
+    - { value: "378", label: Enquiries }
+    - { value: "₹6.32", label: Cost per enquiry }
     - { value: "6x", label: Return on ad spend }
-
-- client: Travel agent, United States
-  headline: 5 to 10 bookings a week, starting from $77
-  story: Every ad carried one clear deal with a price on it. A simple lead form and quick follow-up brought in 28 qualified leads on the first $77.
+- name: Travel agent, United States
+  photo: usa.jpg
+  result: 5 to 10 bookings a week
+  did: Ads with one deal and one price, a lead form and quick follow-up.
   stats:
-    - { value: "28", label: Qualified leads }
+    - { value: "28", label: Leads from $77 }
     - { value: "$2.75", label: Cost per lead }
     - { value: "270K+", label: Organic views }
