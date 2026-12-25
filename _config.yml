@@ -1,4 +1,4 @@
-# Site settings. Edit these, commit, and GitHub Pages rebuilds the site.
+# Site settings. Edit these, commit, and Vercel rebuilds the site.
 title: Clientness
 tagline: Consulting for new agency owners
 description: Hourly consulting and weekly mentorship for people starting an agency. Book a free 15 minute call and get a 7 day roadmap.
@@ -13,8 +13,8 @@ whatsapp_text: Hi, I want the free 7 day roadmap for my agency.
 email: clientnessmedia@gmail.com
 instagram: https://instagram.com/clientness
 
-# url and baseurl are left out on purpose. GitHub Pages fills them in,
-# so links work on github.io/<repo>/ and on a custom domain.
+# The main address of the site. Change this if you add your own domain in Vercel.
+url: https://clientness.vercel.app
 
 exclude:
   - README.md

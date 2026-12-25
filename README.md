@@ -1,6 +1,6 @@
 # Clientness
 
-Website for **Clientness**, consulting that takes agencies from zero to one. Built with Jekyll and made for GitHub Pages.
+Website for **Clientness**, consulting that takes agencies from zero to one. Built with Jekyll and hosted on Vercel at https://clientness.vercel.app
 
 ## Edit the content
 
@@ -17,7 +17,7 @@ Website for **Clientness**, consulting that takes agencies from zero to one. Bui
 
 Stock photos in `assets/images/stock/` are from Unsplash.
 
-Commit to `main` and GitHub Pages rebuilds the site.
+Commit to `main` and Vercel rebuilds the site.
 
 ## Preview on your computer
 
@@ -28,7 +28,7 @@ bundle exec jekyll serve
 
 ## Good to know
 
-- `url` and `baseurl` are not set, because GitHub Pages fills them in.
-- `vercel.json` tells Vercel to build with Jekyll if the project is still connected there.
+- `url` in `_config.yml` is the main address. Update it if you add a custom domain.
+- `vercel.json` tells Vercel to build with Jekyll.
 - `blog/`, `style.css` and `app.js` belong to the earlier Meta Ads site. The blog still works but is not linked from the home page.
 - Body copy avoids en dashes and em dashes, except in number ranges.
