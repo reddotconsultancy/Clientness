@@ -7,7 +7,7 @@
   {% assign d = page.description | default: site.description %}
   <title>{{ t | escape }}</title>
   <meta name="description" content="{{ d | escape }}">
-  <meta name="theme-color" content="#fffef8">
+  <meta name="theme-color" content="#fbfaf5">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.title }}">
@@ -16,6 +16,9 @@
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/jpeg" href="{{ '/assets/images/logo/clientness-favicon.jpg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
