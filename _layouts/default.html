@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title %}{% assign t = page.title | append: " | " | append: site.title %}{% else %}{% assign t = site.title | append: " | " | append: site.tagline %}{% endif %}
+  {% assign d = page.description | default: site.description %}
+  <title>{{ t | escape }}</title>
+  <meta name="description" content="{{ d | escape }}">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ t | escape }}">
+  <meta property="og:description" content="{{ d | escape }}">
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/jpeg" href="{{ '/assets/images/logo/clientness-favicon.jpg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/site/logo-dark.png' | relative_url }}" alt="Clientness" width="406" height="54"></a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}#how">How it works</a>
+      <a href="{{ '/' | relative_url }}#work">Case studies</a>
+      <a href="{{ '/' | relative_url }}#questions">Questions</a>
+    </nav>
+    {% include book.html class="btn small" label="Book a call" %}
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="foot wrap">
+    <p>&copy; {{ site.time | date: "%Y" }} Clientness, by Red Dot</p>
+    <nav aria-label="Footer">
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:{{ site.email }}">Email</a>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/tos/' | relative_url }}">Terms</a>
+      <a href="{{ '/refund/' | relative_url }}">Refunds</a>
+    </nav>
+    <p class="fine">Results shown come from specific clients. They are not typical and not a promise. Yours will depend on your market, your offer and the work you put in. Clientness is not affiliated with or endorsed by Meta.</p>
+  </footer>
+</body>
+</html>

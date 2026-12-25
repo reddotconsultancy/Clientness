@@ -1,374 +1,139 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clientness · Instagram marketing for local businesses — ₹9,999/month</title>
-<meta name="description" content="Clientness makes and publishes your Instagram posts, reels and stories and manages one Meta ad campaign — ₹9,999 a month. Content, calendar and ads, all handled. Book a call.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#ffffff">
-<link rel="canonical" href="https://clientness.vercel.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231f3dff'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23fff'/%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Clientness">
-<meta property="og:title" content="Clientness · Instagram marketing for local businesses">
-<meta property="og:description" content="Posts, reels, stories and one Meta ad campaign — made, published and managed for you. ₹9,999 a month.">
-<meta property="og:url" content="https://clientness.vercel.app/">
-<meta property="og:locale" content="en_IN">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Clientness · Instagram marketing for local businesses">
-<meta name="twitter:description" content="Posts, reels, stories and one Meta ad campaign — made, published and managed for you. ₹9,999 a month.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Clientness Instagram Marketing",
-  "serviceType": "Instagram content and Meta ads management",
-  "provider": { "@type": "Organization", "name": "Clientness", "url": "https://clientness.vercel.app/" },
-  "areaServed": "IN",
-  "description": "Monthly Instagram marketing for local businesses: posts, reels, stories, a content calendar and one managed Meta ad campaign.",
-  "offers": {
-    "@type": "Offer",
-    "price": "9999",
-    "priceCurrency": "INR",
-    "availability": "https://schema.org/InStock",
-    "url": "https://clientness.vercel.app/"
-  }
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#0b0b0c; --muted:#55555b; --line:#e6e6e2; --soft:#f5f5f3; --soft2:#efeff0;
-  --accent:#1f3dff; --accent-tint:#eef0ff; --white:#fff; --r:20px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0 0 16px;font-weight:800}
-h1{font-size:clamp(36px,6vw,66px)}
-h2{font-size:clamp(28px,4vw,46px)}
-h3{font-size:21px;font-weight:700;letter-spacing:-.015em}
-p{margin:0 0 16px;color:var(--muted)}
-a{color:inherit}
-ul{margin:0;padding-left:0;list-style:none}
-.sec{padding:84px 0}
-.ey{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-tint);border-radius:999px;padding:6px 14px;margin-bottom:18px}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:none;cursor:pointer;transition:transform .12s,box-shadow .12s;box-shadow:0 8px 22px -10px rgba(31,61,255,.8)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(31,61,255,.9)}
-.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
-.btn.ghost:hover{border-color:var(--ink)}
-.btn.white{background:#fff;color:var(--ink);box-shadow:none}
-
-/* nav */
-nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav-in{height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
-.logo i{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;flex:none}
-.logo i::after{content:"";width:11px;height:11px;border-radius:50%;border:2px solid #fff}
-.nav-links{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
-.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--ink)}
-
-/* hero */
-.hero{padding:70px 0 20px}
-.hero-row{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.hero p.lede{font-size:19px;max-width:48ch}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-.pricecard{border:1.5px solid var(--line);border-radius:26px;padding:28px;background:linear-gradient(180deg,#fff,var(--soft))}
-.pricecard .tagp{font-size:14px;font-weight:600;color:var(--muted);margin:0}
-.price{font-size:68px;font-weight:800;line-height:1;margin:6px 0 2px;letter-spacing:-.03em}
-.price span{font-size:20px;font-weight:600;color:var(--muted)}
-.pricecard small{display:block;font-size:13.5px;color:var(--muted);margin:10px 0 18px}
-.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:14px;color:var(--muted)}
-.trust b{color:var(--ink)}
-
-/* two-card row */
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{border:1.5px solid var(--line);border-radius:var(--r);padding:28px;background:#fff}
-.card.get{background:var(--accent-tint);border-color:#dbe0ff}
-.card h3{margin-bottom:16px}
-.card li{display:flex;gap:11px;margin-bottom:11px;font-size:15.5px;color:#33343a;line-height:1.4}
-.card li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;margin-top:1px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
-.card.no li::before{background:#f0f0ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 5l6 6M11 5l-6 6' fill='none' stroke='%238a8a90' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
-
-/* portfolio */
-.band{background:var(--soft)}
-.tabs{display:inline-flex;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:6px;margin:6px 0 32px}
-.tab{border:none;background:none;font-family:inherit;font-size:15px;font-weight:600;color:var(--muted);padding:9px 20px;border-radius:999px;cursor:pointer;transition:.15s;white-space:nowrap}
-.tab.on{background:var(--accent);color:#fff}
-.tab:not(.on):hover{color:var(--ink)}
-.gallery{display:grid;gap:18px}
-.gallery.posts,.gallery.ads{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.gallery.reels{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
-.item{border-radius:18px;overflow:hidden;position:relative;border:1.5px solid var(--line);background:#fff;transition:transform .15s,box-shadow .15s}
-.item:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(11,11,12,.4)}
-.item .ph{aspect-ratio:4/5;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
-.gallery.reels .ph{aspect-ratio:9/16}
-.item img,.item video{display:block;width:100%;height:100%;object-fit:cover}
-.gallery.posts .media,.gallery.ads .media{aspect-ratio:4/5}
-.gallery.reels .media{aspect-ratio:9/16}
-.item .media{position:relative;background:#111}
-.item .cap{font-size:17px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
-.item .tagp{font-size:12.5px;font-weight:600;opacity:.85}
-.item .type{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;opacity:.8}
-.play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
-.play::after{content:"";width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 6px 20px rgba(0,0,0,.35);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231f3dff'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:54% center;background-size:26px}
-.badge{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.55);color:#fff;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
-.work-note{font-size:14px;color:var(--muted);margin-top:26px}
-
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step b{display:block;font-size:34px;font-weight:800;color:var(--accent);letter-spacing:-.02em;margin-bottom:10px}
-.step h3{font-size:18px;margin-bottom:8px}
-.step p{font-size:14.5px}
-.terms{margin-top:24px;background:#fff}
-.terms li{display:flex;gap:11px;margin-bottom:10px;font-size:15px;color:#33343a}
-.terms li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:9px}
-
-/* dark book band */
-.dark{background:var(--ink);color:#fff}
-.dark h2{color:#fff}.dark p{color:#c9c9cf}
-.book-in{text-align:center;max-width:640px;margin:0 auto}
-.dark .btn.white{box-shadow:0 10px 30px -12px rgba(255,255,255,.4)}
-
-/* footer */
-footer{background:var(--ink);color:#8d8d94;padding:0 0 40px}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;padding-top:30px;border-top:1px solid #26262b}
-.foot a{color:#c9c9cf;text-decoration:none;margin-left:22px;font-size:14px}.foot a:hover{color:#fff}
-footer small{display:block;margin-top:16px;font-size:12.5px;color:#6a6a71;line-height:1.6}
-
-@media(max-width:860px){
-  .hero-row,.row2{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .nav-links{display:none}
-  .sec{padding:60px 0}
-}
-@media(max-width:480px){
-  .steps{grid-template-columns:1fr}
-  .gallery.posts,.gallery.ads,.gallery.reels{grid-template-columns:1fr 1fr}
-  .foot{flex-direction:column;align-items:flex-start}.foot a{margin-left:0;margin-right:20px}
-}
-</style>
-</head>
-<body>
-
-<nav>
-  <div class="wrap nav-in">
-    <div class="logo"><i></i>Clientness</div>
-    <div class="nav-links">
-      <a href="#work">Work</a><a href="#plan">Plan</a><a href="#process">How it works</a><a href="#book">Book a call</a>
-    </div>
-    <a class="btn" href="#book" style="padding:10px 20px;font-size:15px">Book a call</a>
+---
+layout: default
+---
+<section class="hero wrap">
+  <h1>We take agencies from zero to one.</h1>
+  <div class="hero-body">
+    <p class="lead">You have the skill. We help you decide what to sell, find the people who need it, and sign your first clients.</p>
+    <p class="actions">
+      {% include book.html class="btn" label="Book a free 15 minute call" %}
+      <a class="text-link" href="#work">See the case studies</a>
+    </p>
   </div>
-</nav>
+  <ol class="path" aria-label="The path from zero to one">
+    <li><b>0</b><span>A skill, and no clients</span></li>
+    <li><span>An offer that makes sense</span></li>
+    <li><span>Calls on the calendar</span></li>
+    <li><b>1</b><span>A client who pays you</span></li>
+  </ol>
+</section>
 
-<!-- ===== HERO / OFFER ===== -->
-<header class="hero">
-  <div class="wrap">
-    <span class="ey">Instagram marketing for local businesses</span>
-    <div class="hero-row">
+<section class="wrap split">
+  <h2>Being good at the work doesn't bring in the work.</h2>
+  <div class="stack">
+    <p>You can run the ads, build the site or edit the videos. Then someone asks what you offer, and the answer is a long list of services.</p>
+    <p>So you post for a week, send a few messages, get one reply, and the call ends with “send me the details”. It is easy to think you need another course.</p>
+    <p class="strong">Usually you need three things: a clear offer, a steady way to start conversations, and a sales call that ends with a price.</p>
+  </div>
+</section>
+
+<section class="wrap" id="how">
+  <div class="intro">
+    <h2>One job a day, for 30 days</h2>
+    <p>We work through it together. After day 30 you run the same month again with a new list.</p>
+  </div>
+  <ol class="steps">
+    {% for s in site.data.steps %}
+    <li>
+      <div class="days">
+        <p>Days {{ s.from }} to {{ s.to }}</p>
+        <div class="dots" aria-hidden="true">{% for i in (1..30) %}<i{% if i <= s.to %} class="{% if i == 30 %}goal{% elsif i >= s.from %}now{% else %}done{% endif %}"{% endif %}></i>{% endfor %}</div>
+      </div>
       <div>
-        <h1>Instagram posts, reels and ads for ₹9,999 a month.</h1>
-        <p class="lede">We make and publish your content and manage one Meta ad campaign for your business. You send your details once, and we handle the rest of the month.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#book">Book a call →</a>
-          <a class="btn ghost" href="#work">See our work</a>
-        </div>
-        <div class="trust">
-          <span><b>Posts · Reels · Stories</b> made &amp; published</span>
-          <span><b>1 ad campaign</b> managed daily</span>
-          <span><b>Cancel anytime</b></span>
-        </div>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+        <p class="result">{{ s.result }}</p>
       </div>
-      <div class="pricecard">
-        <p class="tagp">Monthly plan</p>
-        <div class="price">₹9,999<span>/mo</span></div>
-        <small>Ad spend is paid to Meta directly from your own card. Minimum ₹300 a day.</small>
-        <a class="btn" href="#book" style="width:100%;justify-content:center">Book a call</a>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- ===== WHAT YOU GET / NOT ===== -->
-<section class="sec" id="plan">
-  <div class="wrap">
-    <div class="row2">
-      <div class="card get">
-        <h3>What you get each month</h3>
-        <ul>
-          <li>8 feed posts, as images and carousels</li>
-          <li>4 reels</li>
-          <li>8 stories, two a week</li>
-          <li>Captions and hashtags for every post</li>
-          <li>A monthly content calendar, with every post published for you</li>
-          <li>1 Meta ad campaign on Instagram, checked daily, with 2 new ad creatives each month</li>
-          <li>Your logo, colours and fonts on everything we make</li>
-          <li>Support through our Telegram bot</li>
-        </ul>
-      </div>
-      <div class="card no">
-        <h3>What is not included</h3>
-        <ul>
-          <li>Calls after you start</li>
-          <li>Reports</li>
-          <li>Revisions and custom requests</li>
-          <li>Photo or video shoots</li>
-          <li>Replies to comments and DMs</li>
-          <li>Other platforms</li>
-          <li>Extra posts or extra campaigns</li>
-          <li>A brand revamp</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+    </li>
+    {% endfor %}
+  </ol>
 </section>
 
-<!-- ===== PORTFOLIO (tabbed, swap-ready) ===== -->
-<section class="sec band" id="work">
-  <div class="wrap">
-    <span class="ey">Our work</span>
-    <h2>Posts, reels and ads we make.</h2>
-    <p style="max-width:52ch">Switch between the tabs to see the kind of content we create. These are samples for now — real client work slots straight in.</p>
-
-    <div class="tabs" id="tabs">
-      <button class="tab on" data-tab="posts">Posts</button>
-      <button class="tab" data-tab="reels">Reels</button>
-      <button class="tab" data-tab="ads">Ads</button>
-    </div>
-
-    <div class="gallery posts" id="gal" aria-live="polite"></div>
-    <p class="work-note">Want to see a specific niche? <a href="#book" style="color:var(--accent);font-weight:600">Book a call</a> and we'll show you work for your type of business.</p>
+<section class="wrap" id="work">
+  <div class="intro">
+    <h2>Case studies</h2>
+    <p>These are businesses my own agency, Red Dot, has worked with. It is the kind of work I'll help you sell and deliver. Figures cover 90 days, reported in April 2026.</p>
   </div>
-</section>
-
-<!-- ===== HOW WE WORK ===== -->
-<section class="sec" id="process">
-  <div class="wrap">
-    <span class="ey">How we work</span>
-    <h2>Four steps. Then it runs.</h2>
-    <p>After the first call, everything happens in Telegram.</p>
-    <div class="steps">
-      <div class="card step"><b>01</b><h3>Book a call &amp; pay</h3><p>We check the plan fits your business. You pay for the first month and we confirm your start.</p></div>
-      <div class="card step"><b>02</b><h3>Send your details once</h3><p>Our Telegram bot asks for your logo, colours, photos, your main offer, and access to your Instagram and ad account.</p></div>
-      <div class="card step"><b>03</b><h3>We build the month</h3><p>We write the calendar, make the posts, reels and stories, and set up your ad campaign.</p></div>
-      <div class="card step"><b>04</b><h3>We publish &amp; run ads</h3><p>Everything goes live on schedule. We check your ad every day and replace weak ads with new ones.</p></div>
-    </div>
-    <div class="card terms">
-      <h3>Terms</h3>
-      <ul>
-        <li>First posts go live within 7 days of finished onboarding.</li>
-        <li>Payment is due before each month starts.</li>
-        <li>You can cancel at any time.</li>
-        <li>There is no refund once a month has started.</li>
-        <li>Late payment pauses the work until it is paid.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== BOOK ===== -->
-<section class="sec dark" id="book">
-  <div class="wrap book-in">
-    <h2>Book a call to get started.</h2>
-    <p>A short call to check the plan fits your business. After that, onboarding and everything else happens in Telegram.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px">
-      <!-- Put your booking link (Cal.com / Topmate / Calendly) in the href below -->
-      <a class="btn white" href="BOOKING_LINK_HERE">Book a call</a>
-      <a class="btn ghost" href="https://instagram.com/clientness" style="background:transparent;color:#fff;border-color:#3a3a40" target="_blank" rel="noopener">Message us on Instagram</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div class="logo" style="color:#fff"><i></i>Clientness</div>
+  <div class="cases">
+    {% for c in site.data.case_studies %}
+    <article class="case">
       <div>
-        <a href="https://instagram.com/clientness" target="_blank" rel="noopener">Instagram</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/refund/">Refund</a>
-        <a href="/tos/">Terms</a>
+        <p class="client">{{ c.client }}</p>
+        <h3>{{ c.headline }}</h3>
       </div>
-    </div>
-    <small>© 2026 Clientness · Instagram marketing for local businesses. Not affiliated with Instagram or Meta. Ad spend is billed by Meta to your own card.</small>
+      <div>
+        <p>{{ c.story }}</p>
+        <dl>
+          {% for s in c.stats %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
+        </dl>
+      </div>
+    </article>
+    {% endfor %}
   </div>
-</footer>
+</section>
 
-<script>
-/* ===========================================================
-   PORTFOLIO DATA — swap in your real media here.
-   - Posts / Ads: add  img:'assets/portfolio/posts/your-file.jpg'
-   - Reels: add        video:'assets/portfolio/reels/your-file.mp4'
-                       poster:'assets/portfolio/reels/your-cover.jpg'
-   Leave img/video empty ('') to show a styled placeholder tile.
-   =========================================================== */
-var WORK = {
-  posts: [
-    {img:'', cap:'Festival offer. 20% off all facials this week.', tag:'Salon', bg:'linear-gradient(145deg,#1f3dff,#6a5cff)'},
-    {img:'', cap:'5 mistakes new gym members make.', tag:'Gym', bg:'linear-gradient(145deg,#0b0b0c,#3a3a45)'},
-    {img:'', cap:'Today’s special: cold coffee, buy one get one.', tag:'Cafe', bg:'linear-gradient(145deg,#ff6b4a,#ffa23c)'},
-    {img:'', cap:'Three signs you are due for a dental check.', tag:'Clinic', bg:'linear-gradient(145deg,#12a150,#49d38a)'},
-    {img:'', cap:'New arrivals just dropped. Swipe to shop.', tag:'Boutique', bg:'linear-gradient(145deg,#a21caf,#e879f9)'},
-    {img:'', cap:'Monsoon menu is here. Book your table.', tag:'Restaurant', bg:'linear-gradient(145deg,#b45309,#f59e0b)'}
-  ],
-  reels: [
-    {video:'', poster:'', cap:'Before &amp; after: a 30-second salon glow-up.', tag:'Salon', bg:'linear-gradient(160deg,#1f3dff,#9333ea)'},
-    {video:'', poster:'', cap:'One day of meals at our cafe.', tag:'Cafe', bg:'linear-gradient(160deg,#ff6b4a,#ff3d7f)'},
-    {video:'', poster:'', cap:'Gym tour in 15 seconds.', tag:'Gym', bg:'linear-gradient(160deg,#0b0b0c,#2563eb)'},
-    {video:'', poster:'', cap:'Patient review: painless dental visit.', tag:'Clinic', bg:'linear-gradient(160deg,#12a150,#0ea5e9)'}
-  ],
-  ads: [
-    {img:'', cap:'Book your first session at half price.', tag:'Gym', bg:'linear-gradient(145deg,#1f3dff,#0ea5e9)'},
-    {img:'', cap:'Free skin check for new clients.', tag:'Clinic', bg:'linear-gradient(145deg,#12a150,#84cc16)'},
-    {img:'', cap:'Flat 25% off this weekend only.', tag:'Boutique', bg:'linear-gradient(145deg,#a21caf,#f43f5e)'},
-    {img:'', cap:'2 for 1 on all coffees, 4–6pm.', tag:'Cafe', bg:'linear-gradient(145deg,#b45309,#f59e0b)'}
-  ]
-};
+<section class="wrap">
+  <div class="intro">
+    <h2>Straight from the ad accounts</h2>
+    <p>Screenshots from campaigns we managed. Client names are hidden.</p>
+  </div>
+  <div class="shots">
+    <figure class="wide">
+      <a href="{{ '/assets/images/site/campaign-results-overview.webp' | relative_url }}"><img src="{{ '/assets/images/site/campaign-results-overview.webp' | relative_url }}" width="1600" height="762" loading="lazy" alt="Meta Ads Manager table showing results from 71 campaigns"></a>
+      <figcaption>One account, 71 campaigns, April 2023 to May 2026</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/images/site/education-whatsapp-results.webp' | relative_url }}"><img src="{{ '/assets/images/site/education-whatsapp-results.webp' | relative_url }}" width="1061" height="852" loading="lazy" alt="Dashboard showing 498 conversations at ₹18.71 each"></a>
+      <figcaption>Education: 498 conversations at ₹18.71 each</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/assets/images/site/ayurveda-awareness-results.webp' | relative_url }}"><img src="{{ '/assets/images/site/ayurveda-awareness-results.webp' | relative_url }}" width="1061" height="852" loading="lazy" alt="Dashboard showing a reach of 153,831 people for ₹338.98"></a>
+      <figcaption>Ayurveda: 153,831 people reached for ₹339</figcaption>
+    </figure>
+  </div>
+</section>
 
-var gal = document.getElementById('gal');
-function esc(s){return s;}
-function render(tab){
-  gal.className = 'gallery ' + tab;
-  var items = WORK[tab] || [];
-  gal.innerHTML = items.map(function(it){
-    var isReel = (tab === 'reels');
-    var media;
-    if(isReel && it.video){
-      media = '<div class="media"><video src="'+it.video+'"'+(it.poster?' poster="'+it.poster+'"':'')+' muted loop playsinline preload="metadata"></video><span class="play"></span></div>';
-    } else if(!isReel && it.img){
-      media = '<div class="media"><img src="'+it.img+'" alt="'+it.cap+'" loading="lazy"></div>';
-    } else {
-      // placeholder tile
-      media = '<div class="ph" style="background:'+it.bg+'">'+
-                '<span class="type">'+(tab==='ads'?'Instagram ad':tab==='reels'?'Reel':'Feed post')+'</span>'+
-                '<span class="cap">'+it.cap+'</span>'+
-                '<span class="tagp">'+it.tag+'</span>'+
-              '</div>';
-    }
-    var badge = '<span class="badge">'+it.tag+'</span>';
-    var showBadge = ((isReel && it.video) || (!isReel && it.img));
-    return '<div class="item">'+media+(showBadge?badge:'')+'</div>';
-  }).join('');
+<section class="wrap">
+  <div class="intro">
+    <h2>Some of the ads we've made</h2>
+  </div>
+  <div class="ads">
+    {% for a in site.data.ads %}<img src="{{ '/assets/images/site/' | append: a.file | append: '.webp' | relative_url }}" width="720" height="720" loading="lazy" alt="{{ a.alt }}">{% endfor %}
+  </div>
+</section>
 
-  // play reels on hover if real video present
-  gal.querySelectorAll('video').forEach(function(v){
-    v.closest('.item').addEventListener('mouseenter',function(){ v.play().catch(function(){}); });
-    v.closest('.item').addEventListener('mouseleave',function(){ v.pause(); });
-  });
-}
-document.getElementById('tabs').addEventListener('click', function(e){
-  var b = e.target.closest('.tab'); if(!b) return;
-  this.querySelectorAll('.tab').forEach(function(t){ t.classList.remove('on'); });
-  b.classList.add('on');
-  render(b.dataset.tab);
-});
-render('posts');
-</script>
-</body>
-</html>
+<section class="wrap">
+  <div class="intro">
+    <h2>What clients say about us</h2>
+  </div>
+  <div class="quotes">
+    {% for q in site.data.quotes %}
+    <blockquote><p>“{{ q.text }}”</p><footer>{{ q.who }}</footer></blockquote>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap split">
+  <h2>Hi, I'm Jasim.</h2>
+  <div class="stack">
+    <p>I run Red Dot, a marketing agency. Finding clients is a part of the job I do every week, in DMs and on calls with real businesses.</p>
+    <p>Clientness is where I help other agency owners do the same. You get the messages, the call structure and the offers I use myself, fitted to what you do.</p>
+  </div>
+</section>
+
+<section class="wrap split" id="questions">
+  <h2>Questions</h2>
+  <div class="faq">
+    {% for f in site.data.faq %}
+    <details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap" id="book">
+  <div class="cta">
+    <h2>Tell me where you're stuck.</h2>
+    <p>15 minutes, free. You'll leave knowing what to work on next.</p>
+    {% include book.html class="btn light" label="Pick a time" %}
+  </div>
+</section>

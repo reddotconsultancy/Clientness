@@ -1,0 +1,23 @@
+# Site settings. Edit these, commit, and GitHub Pages rebuilds the site.
+title: Clientness
+tagline: Taking agencies from zero to one
+description: Clientness helps new agency owners go from zero to one. Work out what to sell, who to sell it to, and how to sign your first clients. Book a free 15 minute call.
+lang: en
+
+# Every "Book a call" button uses this link.
+booking_url: https://cal.com/clientness/15min
+email: clientnessmedia@gmail.com
+instagram: https://instagram.com/clientness
+
+# url and baseurl are left out on purpose. GitHub Pages fills them in,
+# so links work on github.io/<repo>/ and on a custom domain.
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vercel.json
+  - vendor
+  # Large originals. The site uses the compressed copies in assets/images/site.
+  - assets/images/case-studies
+  - assets/images/ad-creatives

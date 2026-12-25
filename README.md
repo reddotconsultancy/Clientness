@@ -1,50 +1,32 @@
 # Clientness
 
-Marketing website for **Clientness**, a performance driven Meta (Facebook and Instagram) Ads agency for small and medium businesses.
+Website for **Clientness**, consulting that takes agencies from zero to one. Built with Jekyll and made for GitHub Pages.
 
-Live site: https://clientness.vercel.app
+## Edit the content
 
-## Tech
+| What | Where |
+| --- | --- |
+| Booking link, email, Instagram | `_config.yml` |
+| Case studies | `_data/case_studies.yml` |
+| 30 day plan | `_data/steps.yml` |
+| Client quotes | `_data/quotes.yml` |
+| Questions | `_data/faq.yml` |
+| Ad gallery | `_data/ads.yml` and `assets/images/site/` |
+| Headline, about and other page text | `index.html` |
+| Colours, type and spacing | `assets/css/main.css` |
 
-Static HTML, CSS and vanilla JavaScript. No build step. Deployed on Vercel from the `main` branch.
+Commit to `main` and GitHub Pages rebuilds the site.
 
-## Project structure
+## Preview on your computer
 
 ```
-.
-├── index.html              Home page
-├── style.css               All site styles
-├── app.js                  Sliders, counters, lightbox, FAQ, etc.
-├── robots.txt              Crawler rules
-├── sitemap.xml             All page and blog URLs
-│
-├── talk-to-expert/         "Talk to an Expert" contact page
-├── tos/                     Terms of Service
-├── privacy/                Privacy Policy
-├── refund/                 Refund Policy
-│
-├── blog/                   Blog section
-│   ├── index.html          Blog index
-│   └── <post-slug>/        One folder per post (clean URLs)
-│
-└── assets/
-    └── images/
-        ├── logo/           Logos and favicon
-        ├── ad-creatives/   Ad creative showcase images
-        ├── case-studies/   Client case study images
-        └── ad-results/     Meta Ads dashboard result images
+bundle install
+bundle exec jekyll serve
 ```
 
-## Conventions
+## Good to know
 
-- Image files use descriptive, lowercase, hyphenated names (for example `meta-ads-case-study-01.png`), never random export hashes.
-- Every image has descriptive `alt` text for accessibility and SEO.
-- Each page includes meta description, canonical, Open Graph and Twitter tags.
-- Blog posts include BlogPosting, FAQPage and BreadcrumbList structured data.
-- Body copy avoids en dashes and em dashes.
-
-## SEO and AEO
-
-- `sitemap.xml` lists every page and blog post.
-- Structured data (JSON-LD) is used across the site for rich results and AI answer engines.
-- Update the domain in canonical, Open Graph, sitemap and schema URLs if the site moves to a custom domain.
+- `url` and `baseurl` are not set, because GitHub Pages fills them in.
+- `vercel.json` tells Vercel to build with Jekyll if the project is still connected there.
+- `blog/`, `style.css` and `app.js` belong to the earlier Meta Ads site. The blog still works but is not linked from the home page.
+- Body copy avoids en dashes and em dashes, except in number ranges.

@@ -1,61 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Talk to an Expert - Clientness</title>
-  <meta name="description" content="Message Clientness on Instagram to book a call with our Meta Ads expert. Fast reply, no forms — just DM us and we'll set up your call.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clientness.vercel.app/talk-to-expert/">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="icon" type="image/jpeg" href="../assets/images/logo/clientness-favicon.jpg">
-</head>
-<body class="policy-page-body">
-
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="header-container">
-      <a href="../" class="logo" style="display: flex; align-items: center;">
-        <img src="../assets/images/logo/clientness-logo-header.png" alt="Clientness Meta Ads agency logo" style="height: 84px; width: auto; display: block;">
-      </a>
-    </div>
-  </header>
-
-  <main class="policy-wrapper">
-    <div class="policy-card-box" style="text-align: center;">
-      <h1 class="policy-title">Talk to a Meta Ads Expert</h1>
-      <p class="policy-meta">The fastest way to reach our team. No forms, no waiting rooms.</p>
-
-      <div class="policy-content" style="max-width: 620px; margin: 0 auto;">
-        <p style="font-size: 17px; line-height: 1.7;">
-          <strong>Message us on Instagram</strong> to book a call with one of our Meta Ads experts.
-          Send us a quick DM with a few details about your business and we'll set up a call at a time that works for you.
-        </p>
-
-        <p style="font-size: 17px; line-height: 1.7;">
-          It's the quickest way to get answers about pricing, process, or how we can grow
-          your Facebook &amp; Instagram campaigns.
-        </p>
-
-        <div style="display: flex; justify-content: center; margin: 40px 0 24px;">
-          <a href="https://ig.me/m/clientness" target="_blank" rel="noopener noreferrer" class="btn btn-white" style="height: 52px; padding: 0 32px; font-size: 16px; border-radius: 30px;">
-            Message us on Instagram
-          </a>
-        </div>
-
-        <p style="font-size: 14px; color: var(--text-secondary); margin-top: 32px;">
-          Prefer email? Reach us at <a href="mailto:clientnessmedia@gmail.com" style="color: #ffffff; text-decoration: underline;">clientnessmedia@gmail.com</a>.
-        </p>
-      </div>
-
-      <div class="policy-footer">
-        <a href="../" class="policy-back-btn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Back to Home
-        </a>
-      </div>
-    </div>
-  </main>
-
-</body>
-</html>
+---
+layout: page
+title: Talk to us
+description: Book a free 15 minute call with Clientness.
+---
+<p>Pick a time that suits you. It takes 15 minutes, and you will leave knowing what to work on next.</p>
+<p>{% include book.html class="btn" label="Book a free 15 minute call" %}</p>
+<p>Prefer to write? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> or message us on <a href="{{ site.instagram }}">Instagram</a>.</p>
